@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --ink: #1b2a4a;
+  --ink-soft: #5b6478;
+  --accent: #e2725b;
+  --accent-dark: #c85a44;
+  --teal: #1f9d8c;
+  --border: #dfe2ec;
+
+  --about-color: #ff6b57;
+  --about-tint: #fff1ee;
+  --projects-color: #0d9488;
+  --projects-tint: #ecfaf8;
+  --skills-color: #e8960c;
+  --skills-tint: #fef6e7;
+  --experience-color: #7c6ff0;
+  --experience-tint: #f3f1fe;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--accent-dark);
+}
+
+ul {
+  list-style: none;
+}
